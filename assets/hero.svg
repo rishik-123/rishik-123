@@ -1,0 +1,73 @@
+<svg width="1200" height="260" viewBox="0 0 1200 260" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Rishik Jariwala - AIoT / OT Engineer, Full-Stack Developer, AI Builder">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050811"/>
+      <stop offset="50%" stop-color="#0B1221"/>
+      <stop offset="100%" stop-color="#070B16"/>
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#22D3EE" stop-opacity="0.9"/>
+      <stop offset="70%" stop-color="#8B5CF6" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(240 130) rotate(0) scale(340 180)">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowViolet" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(960 120) rotate(0) scale(320 180)">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="0.7" stroke-opacity="0.45"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="260" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="260" rx="16" fill="url(#grid)"/>
+  <rect width="1200" height="260" rx="16" fill="url(#glowCyan)"/>
+  <rect width="1200" height="260" rx="16" fill="url(#glowViolet)"/>
+
+  <!-- Top & bottom hairline accents -->
+  <rect x="0" y="1" width="1200" height="2" fill="url(#accentLine)"/>
+  <rect x="0" y="257" width="1200" height="2" fill="url(#accentLine)"/>
+
+  <!-- Decorative geospatial / node telemetry rings on right -->
+  <g opacity="0.55">
+    <circle cx="1030" cy="130" r="76" stroke="#22D3EE" stroke-width="1" stroke-dasharray="6 6">
+      <animateTransform attributeName="transform" type="rotate" from="0 1030 130" to="360 1030 130" dur="36s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1030" cy="130" r="52" stroke="#8B5CF6" stroke-width="1" stroke-dasharray="4 5">
+      <animateTransform attributeName="transform" type="rotate" from="360 1030 130" to="0 1030 130" dur="24s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1030" cy="130" r="24" stroke="#3B82F6" stroke-width="1.2"/>
+    <circle cx="1030" cy="130" r="4.5" fill="#22D3EE">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Status pill -->
+  <rect x="64" y="46" width="236" height="26" rx="13" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+  <circle cx="82" cy="59" r="4" fill="#22D3EE">
+    <animate attributeName="opacity" values="1;0.4;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="95" y="63" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="1.2">
+    COMMAND CENTER · MUMBAI
+  </text>
+
+  <!-- Main Heading -->
+  <text x="64" y="128" fill="#F8FAFC" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="48" font-weight="800" letter-spacing="2.5">
+    RISHIK JARIWALA
+  </text>
+
+  <!-- Subtitle -->
+  <text x="64" y="166" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15.5" font-weight="600" letter-spacing="1.6">
+    AIoT / OT ENGINEER  |  FULL-STACK DEVELOPER  |  AI BUILDER
+  </text>
+
+  <!-- Bottom metadata line -->
+  <text x="64" y="208" fill="#94A3B8" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="13.5">
+    AI &amp; IoT Projects Intern @ IGG Axion  ·  Ex-DeepCytes  ·  2x IIT Hackathon Finalist
+  </text>
+</svg>
